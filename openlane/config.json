@@ -1,0 +1,11 @@
+{
+    "DESIGN_NAME": "HA",
+    "VERILOG_FILES": "dir::../rtl/HA.v",
+    "CLOCK_PORT": "",
+    "CLOCK_PERIOD": 10,
+    "RUN_CTS": false,
+    "FP_PDN_MULTILAYER": true,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 100 100",
+    "CORE_AREA": "10 10 90 90"
+}
