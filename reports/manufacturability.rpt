@@ -1,0 +1,19 @@
+Design Name: HA
+Run Directory: /openlane/designs/HA/runs/RUN_2026.10.30_18.05.08
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/HA/runs/RUN_2026.10.30_18.05.08/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/HA/runs/RUN_2026.10.30_18.05.08/logs/signoff/37-HA.lef.lvs.log
+Number of nets: 11                         |Number of nets: 11                         
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/HA/runs/RUN_2026.10.30_18.05.08/logs/signoff/39-arc.log
+Pin violations: 0
+Net violations: 0
